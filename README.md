@@ -1,4 +1,4 @@
-# FPT QEMU + Yocto + U-Boot + Kernel Module Lab
+# QEMU + Yocto + U-Boot + Kernel Module Lab
 
 This repository is a laptop-only practice project intended to help you talk about:
 
